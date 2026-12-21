@@ -31,7 +31,7 @@ Public Kaggle "Customer Support Ticket Dataset" (suraj520): 8,469 tickets. The d
 **Conclusion:** ticket type is unrelated to ticket text in this dataset, so no ticket could be auto-routed safely. Recommended next steps: audit and relabel a sample of tickets, fix the intake form and timestamp capture, then re-run the study before any automation.
 
 ## Screenshots
-![Power BI dashboard](images/dashboard.png)
+![Power BI dashboard](images/Dashboard.png)
 ![Jira backlog and sprint](images/jira.png)
 ![Confluence requirements page](images/confluence.png)
 
