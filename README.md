@@ -2,7 +2,7 @@
 
 A business-analysis portfolio project. Before building an AI assistant that routes support tickets, I tested whether the data could support one, then wrote the requirements, test cases and Jira backlog for a safe delivery.
 
-**Tools:** Python (pandas, scikit-learn), Power BI, Excel, Jira, Confluence
+**Tools:** Python (pandas, scikit-learn), Power BI, Excel, Jira, Confluence.
 
 ## Business question
 Can an NLP assistant classify support tickets and auto-route them at a 0.85 confidence threshold, with critical issues always escalated to a human?
